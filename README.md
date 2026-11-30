@@ -6,7 +6,7 @@
 
 ## 📚 Projects
 
-Check out to my [Data Portfolio](https://github.com/MantasTech/Data-Portfolio/blob/main/README.md) to find some of my projects!
+Check out to my [Analytics Portfolio](https://github.com/MantasTech/Data-Portfolio/blob/main/README.md) to find some of my projects!
 ## 💻 Tools
 
 - **Language**: SQL, Python, C#, Lua
@@ -15,7 +15,7 @@ Check out to my [Data Portfolio](https://github.com/MantasTech/Data-Portfolio/bl
 
 ## 🌄 Beyond Data Science
 
--  I love to play padel and stay active
+-  I love to stay active
 -  Develop virtual reality apps
 -  Participate in Web3 comunity projects
 
